@@ -33,7 +33,7 @@ pytest-3
 ```
 # Example
 
-The following example is reported in [`notebooks/pattern_clustering.ipynb`](https://github.com/nokia/pattern-clustering/blob/main/notebooks/pattern_clustering.ipynb). It uses the input log `notebooks/Xorg.0.log`.
+The following example is reported in [`notebooks/pattern_clustering.ipynb`](https://github.com/nokia/pattern-clustering/blob/main/notebooks/pattern_clustering.ipynb). It uses the input log [`notebooks/Xorg.0.log`](https://github.com/nokia/pattern-clustering/blob/main/notebooks/Xorg.0.log).
 
 ```python
 from pattern_clustering.html import clustered_lines_to_html
