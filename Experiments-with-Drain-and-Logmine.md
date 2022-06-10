@@ -9,6 +9,7 @@ See the [Installation](Installation) steps.
 
 ## Drain
 
+We use a slightly modified version of `Drain` as some important results are not return by the standard version.
 ```shell
 cd ~/git/
 git clone git@github.com:raynalm/Drain3.git
@@ -16,8 +17,9 @@ cd Drain3
 sudo python3 setup.py install
 ```
 
-## LogMine: 
+## LogMine
 
+We use a slightly modified version of `LogMine` as some important results are not return by the standard version.
 ```shell
 cd ~/git/
 git clone git@github.com:raynalm/logmine.git
