@@ -26,6 +26,6 @@ sudo pip3 install -r requirements_dev.txt
 
 This repository provides some notebooks:
 * [`pattern_clustering.ipynb`](https://github.com/nokia/pattern-clustering/blob/main/notebooks/tutorial/pattern_clustering.ipynb) presents a minimal example ;
-* [`experiments_pattern_clustering.ipynb`](https://github.com/nokia/pattern-clustering/blob/main/notebooks/experiments_icpr/experiments_pattern_clustering.ipynb) contains the experiments realized in our ICPR'2022 paper.
+* [`minimal.ipynb`](https://github.com/nokia/pattern-clustering/blob/main/notebooks/experiments_icpr/minimal.ipynb) demonstrates how to process the Apache log using Logmine, Drain, and the pattern_clustering module.
 
 To install Jupyter lab, we refer the reader to [this link](https://jupyterlab.readthedocs.io/en/stable/getting_started/installation.html).
