@@ -27,7 +27,7 @@ sudo python3 setup.py install
 
 You could use either Jupyter notebook or Jupyter lab. We recommend [Jupyter lab](https://jupyterlab.readthedocs.io/en/stable/getting_started/installation.html).
 
-# Tests
+# Experiments
 
 Run:
 ```shell
