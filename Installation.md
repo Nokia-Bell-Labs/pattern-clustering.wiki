@@ -1,23 +1,25 @@
 # Git installation
 ## Debian, Ubuntu
 
-Required dependencies:
+Install build dependencies:
 ```shell
 sudo apt update
 sudo apt install git python3 python3-setuptools python3-pip g++ libboost-dev libboost-python-dev
-sudo pip3 install -r requirements.txt
-```
-For developpers, also run:
-```shell
-sudo pip3 install -r requirements_dev.txt
-```
-Installation:
+Get the `pattern_clustering` module and install it:
 ```shell
 mkdir ~/git
 cd ~/git
 git clone https://github.com/nokia/pattern-clustering
 cd pattern-clustering
 sudo python3 ./setup.py install
+```
+Install python dependencies:
+```
+sudo pip3 install -r requirements.txt
+```
+For developpers, also run:
+```shell
+sudo pip3 install -r requirements_dev.txt
 ```
 # Notebooks
 
