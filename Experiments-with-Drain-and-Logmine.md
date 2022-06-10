@@ -1,7 +1,7 @@
 
 # Installation
 
-This section explains how to install the log clustering algorithms involved in [`experiments_pattern_clustering.ipynb`](https://github.com/nokia/pattern-clustering/blob/main/notebooks/experiments_pattern_clustering.ipynb)
+This section explains how to install the log clustering algorithms involved in [`experiments`](https://github.com/nokia/pattern-clustering/blob/main/notebooks/experiments)
 
 ## Pattern clustering
 
@@ -36,4 +36,4 @@ Once Jupyter is installed, run:
 ```shell
 jupyter lab
 ```
-Open `experiments_pattern_clustering.ipynb` and run the cells.
+Open [`minimal.ipynb`](https://github.com/nokia/pattern-clustering/blob/main/notebooks/experiments_icpr/minimal.ipynb) and run the whole notebook.
