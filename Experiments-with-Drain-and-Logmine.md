@@ -27,7 +27,7 @@ cd logmine
 sudo python3 setup.py install
 ```
 
-# Experiments
+# Test
 
 To open the notebook, you require either Jupyter notebook or Jupyter lab. We recommend [Jupyter lab](https://jupyterlab.readthedocs.io/en/stable/getting_started/installation.html).
 
@@ -36,4 +36,4 @@ Once Jupyter is installed, run:
 ```shell
 jupyter lab
 ```
-Open [`minimal.ipynb`](https://github.com/nokia/pattern-clustering/blob/main/notebooks/experiments_icpr/minimal.ipynb) and run the whole notebook.
+From Jupyter, open [`minimal.ipynb`](https://github.com/nokia/pattern-clustering/blob/main/notebooks/experiments_icpr/minimal.ipynb) and run the whole notebook.
