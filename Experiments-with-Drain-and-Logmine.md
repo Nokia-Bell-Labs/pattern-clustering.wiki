@@ -3,7 +3,7 @@ This page explains how to install the log clustering algorithms involved in [`ex
 # Installation
 ## Pattern clustering
 
-See the [Installation](Installation) page
+See the [Installation](Installation) steps.
 
 ## Drain
 
