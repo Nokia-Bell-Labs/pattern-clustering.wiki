@@ -4,7 +4,7 @@
 Required dependencies:
 ```shell
 sudo apt update
-sudo apt install git python3 python3-setuptools python3-pip g++ libboost-all-dev
+sudo apt install git python3 python3-setuptools python3-pip g++ libboost-dev libboost-python-dev
 sudo pip3 install -r requirements.txt
 ```
 For developpers, also run:
