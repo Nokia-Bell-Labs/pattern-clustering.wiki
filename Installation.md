@@ -5,7 +5,11 @@ Required dependencies:
 ```shell
 sudo apt update
 sudo apt install git python3 python3-setuptools python3-pip g++ libboost-all-dev
-sudo pip3 install pybgl
+sudo pip3 install -r requirements.txt
+```
+For developpers, also run:
+```shell
+sudo pip3 install -r requirements_dev.txt
 ```
 Installation:
 ```shell
