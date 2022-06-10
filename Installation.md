@@ -18,7 +18,7 @@ Install python dependencies:
 ```
 sudo pip3 install -r requirements.txt
 ```
-For developpers, also run:
+If you want to run the tests and build the documentation, also run:
 ```shell
 sudo pip3 install -r requirements_dev.txt
 ```
