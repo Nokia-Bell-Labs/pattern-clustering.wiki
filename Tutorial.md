@@ -3,7 +3,7 @@
 1. Load the text file (`/var/log/Xorg.0.log` in this example):
 
 ```python
-FILENAME = "/var/log/Xorg.0.log" # Or any other log file
+FILENAME = "/var/log/Xorg.0.log" # Or any arbitrary log file
 with open(FILENAME) as f:
     XORG_LINES = [line.strip() for line in f.readlines()]
 ```
