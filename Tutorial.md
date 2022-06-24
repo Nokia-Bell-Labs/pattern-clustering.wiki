@@ -71,24 +71,13 @@ pattern-clustering -i /var/log/Xorg.0.log -t 0.9
 
 * To specify custom patterns, create a JSON file containing the algorithm's parameters. Note that in the example below, if a key is omitted, the program uses the default parameters.
 
-  * You could start with a more complete configuration file (corresponding to the default settings) by running the following python code:
+  * You could start with a more complete configuration file (here, arbitrarily named `/tmp/conf.json`) as follows:
 
-```python
-import json
-from pattern_clustering import MAP_NAME_RE
-
-with open("/tmp/conf.json", "w") as f:
-    json.dump(
-        {
-            "threshold" : 0.6,
-            "patterns" : MAP_NAME_RE
-        },
-        indent=4,
-        fp=f
-    )
+```bash
+pattern-clustering-mkconf > /tmp/conf.json
 ```
 
-   * You may obviously discard, add or modify some patterns. The example below defines the `"error level"` pattern and only keep relevant defaults patterns for `/var/log/Xorg.0.log`.
+   * You may obviously discard, add or modify some patterns from `/tmp/conf.json`. The example below defines the `"error level"` pattern and only keep relevant defaults patterns for `/var/log/Xorg.0.log`.
 
 ```json
 {
