@@ -2,7 +2,7 @@
 
 The tutorial considers the `/var/log/Xorg.0.log` as an input file ([example](https://raw.githubusercontent.com/nokia/pattern-clustering/main/notebooks/tutorial/Xorg.0.log)).
 
-The presented methodology holds for any text file (e.g., file storing system command outputs).
+The presented methodology holds for any text file (e.g., a file storing a system command output).
 
 # Basic usage
 ## In command-line
