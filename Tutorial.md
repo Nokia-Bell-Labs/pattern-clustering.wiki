@@ -5,7 +5,7 @@ The tutorial considers the `/var/log/Xorg.0.log` as an input file ([example](htt
 The presented methodology holds for any text file (e.g., a file storing a system command output).
 
 # Basic usage
-## In command-line
+## In command line
 
 1. The following command shows how to run the clustering:
 
