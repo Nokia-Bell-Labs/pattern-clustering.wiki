@@ -92,7 +92,7 @@ with open("/tmp/conf.json", "w") as f:
 
 ```json
 {
-    "threshold": 0.6,
+    "threshold": 0.5,
     "patterns": {
         "int": "(-|[+])?[0-9]+",
         "float": "(-|[+])?[0-9]+([.][0-9]+)?",
