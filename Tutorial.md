@@ -99,7 +99,7 @@ with open("/tmp/conf.json", "w") as f:
         "spaces": "\\s+",
         "path": "(/[-/:._a-zA-Z0-9]+)",
         "word": "\\S+",
-        "error level": "\\(EE|--|==|\\*\\*\\)"
+        "error level": "\\((EE|--|==|\\*\\*)\\)"
     }
 }
 ```
@@ -118,19 +118,26 @@ The snippet below reproduces what we have done in the previous section:
 from pattern_clustering import *
 from pybgl.html         import html
 
+# Loads the input file
 FILENAME = "/var/log/Xorg.0.log" # Or any arbitrary log file
 with open(FILENAME) as f:
     LINES = [line.strip() for line in f.readlines()]
     
+# Reuses some patterns defined in the module
+map_name_re = {
+    name : regexp
+    for (name, regexp) in MAP_NAME_RE.items()
+    if name in {"int", "float", "spaces", "path", "word"}
+}
+
+# Adds a custom pattern
+map_name_re["error level"] = "\((EE|--|==|\*\*)\)"
+
+# Updates the defaults parameters
 env = PatternClusteringEnv()
-env.set_patterns({
-    "int": MAP_NAME_RE["int"],
-    "float" : MAP_NAME_RE["float"],
-    "spaces": MAP_NAME_RE["spaces"],
-    "path": MAP_NAME_RE["path"],
-    "word": "\\S+",
-    "my pattern": "\(EE|--|==|\*\*\)"
-})
+env.set_patterns(map_name_re)
+
+# Runs the clustering and displays the results
 CLUSTERS = pattern_clustering(LINES, max_dist=0.5)
 html(pattern_clustering_to_html(LINES, CLUSTERS))
 ```
