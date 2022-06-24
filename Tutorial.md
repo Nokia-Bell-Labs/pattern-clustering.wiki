@@ -2,7 +2,7 @@
 
 The tutorial considers the `/var/log/Xorg.0.log` as an input file ([example](https://raw.githubusercontent.com/nokia/pattern-clustering/main/notebooks/tutorial/Xorg.0.log)).
 
-The presented methodology holds for any log file.
+The presented methodology holds for any text file (e.g., file storing system command outputs).
 
 # Basic usage
 ## In command-line
@@ -27,7 +27,7 @@ pattern-clustering --help
 
 ## In python
 
-1. Load the text file (`/var/log/Xorg.0.log` in this example):
+1. Load the input file:
 
 ```python
 LOG_FILENAME = "/var/log/Xorg.0.log" # Or any arbitrary log file
@@ -44,7 +44,7 @@ CLUSTERS = pattern_clustering(LINES)
 print(CLUSTERS)
 ```
 
-3. For a more readable output, run:
+3. For a more readable output, run in Jupyter:
 
 ```python
 from pattern_clustering import pattern_clustering_to_html
