@@ -13,6 +13,6 @@ with open(FILENAME) as f:
 ```python
 from pattern_clustering import pattern_clustering
 
-map_row_cluster = pattern_clustering(LINES, async=True)
+map_row_cluster = pattern_clustering(LINES, use_async=True)
 pprint(map_row_cluster)
 ```
