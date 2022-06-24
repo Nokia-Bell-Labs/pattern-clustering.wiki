@@ -41,7 +41,7 @@ with open(LOG_FILENAME) as f:
 from pattern_clustering import pattern_clustering
 
 CLUSTERS = pattern_clustering(LINES)
-pprint(CLUSTERS)
+print(CLUSTERS)
 ```
 
 3. For a more readable output, run:
